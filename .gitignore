@@ -1,0 +1,13 @@
+# VS Code
+.vscode/
+
+# Dev Container
+.devcontainer/
+
+# ESP-IDF build
+build/
+managed_components/
+
+# ESP-IDF generated files
+sdkconfig
+sdkconfig.old
